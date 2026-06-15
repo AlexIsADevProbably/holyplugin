@@ -16,18 +16,15 @@ public static class TextUtility
         
         for (int i = 0; i < len; i++)
         {
-            // Skip spaces to save characters in the string payload
             if (text[i] == ' ') 
             {
                 result += " ";
                 continue;
             }
-            
-            // Calculate the percentage across the string
+
             float t = len > 1 ? (float)i / (len - 1) : 0f;
             Color lerpedColor = Color.Lerp(startColor, endColor, t);
             
-            // Convert to hex and wrap the character
             string hex = ColorUtility.ToHtmlStringRGB(lerpedColor);
             result += $"<color=#{hex}>{text[i]}</color>";
         }
@@ -40,7 +37,6 @@ public static class TextUtility
     /// </summary>
     public static string ApplyGradient(string text, string hexStart, string hexEnd)
     {
-        // Ensure hex strings start with '#'
         ColorUtility.TryParseHtmlString(hexStart.StartsWith("#") ? hexStart : "#" + hexStart, out Color startColor);
         ColorUtility.TryParseHtmlString(hexEnd.StartsWith("#") ? hexEnd : "#" + hexEnd, out Color endColor);
         
