@@ -2,7 +2,7 @@
 Main plugin for Alex's Dev Server.
 
 # What is this plugin?
-This is a plugin I made in a couple days as a remake to Dr. Brights items.
+This is a plugin I made in a couple days as a remake to Dr. Brights Mayhem items.
 
 # Requirements
   - HintServiceMeow
