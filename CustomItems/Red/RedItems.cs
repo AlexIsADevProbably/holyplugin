@@ -277,7 +277,7 @@ public sealed class MayhemCoin : RedItemBase
     {
         string[] effects =
         {
-            "MovementBoost", "Scp207", "AntiScp207", "Invigorated", "Vitality", "Sinkhole", "SilentWalk", "Burned", "Tazed", "Manic"
+            "MovementBoost", "Scp207", "AntiScp207", "Invigorated", "Vitality", "Sinkhole", "SilentWalk", "Burned"
         };
 
         ApplyEffectByName(player, effects[Random.Range(0, effects.Length)], (byte)Random.Range(1, 6), 20f);
