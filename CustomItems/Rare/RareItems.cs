@@ -948,7 +948,6 @@ public sealed class HomecookedDinner : RareItemBase
 
         player.ArtificialHealth = Mathf.Max(player.ArtificialHealth, 280f);
         ApplyEffectByName(player, "Invigorated", 1, 30f);
-        ApplyEffectByName(player, "Manic", 1, 30f);
     }
 }
 
@@ -961,12 +960,12 @@ public sealed class PaddedArmour : RareItemBase
 
     protected internal override void OnPickup(Player player, Item item)
     {
-        ApplyFirstEffectByName(player, new[] { "SilentWalk", "SilentWalking" }, 1, 999f);
+        ApplyFirstEffectByName(player, new[] { "SilentWalk"}, 1, 999f);
     }
 
     protected internal override void OnGranted(Player player, Item item)
     {
-        ApplyFirstEffectByName(player, new[] { "SilentWalk", "SilentWalking" }, 1, 999f);
+        ApplyFirstEffectByName(player, new[] { "SilentWalk"}, 1, 999f);
     }
 }
 
